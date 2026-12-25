@@ -27,7 +27,7 @@ variable "instances" {
         }
         "worker-redhat" = {
             ami = "ami-0004c7e48ea91999c" # Red Hat Enterprise Linux version 10 (HVM)
-            user = "ec-user"
+            user = "ec2-user"
             os_family = "redhat"
             instance_type = "t3.micro"
         }
